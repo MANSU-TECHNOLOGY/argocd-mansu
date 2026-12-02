@@ -1,0 +1,40 @@
+name: mansu-business-app
+project: mansu-project
+namespace: sandbox
+values: |-
+  fullnameOverride: mansu-business-app
+  image:
+    repository: afrioneltd/mansu-business-app:app-0
+  namespace: sandbox
+  containerPort: 3000
+  autoscaling:
+    enabled: false
+  role:
+    enabled: true
+  ingress:
+    host: corporate-sandbox
+    domain: mansu.io
+  resources:
+    requests:
+      memory: "256Mi"
+      cpu: "100m"
+    limits:
+      memory: "768Mi"
+      cpu: "500m"
+  lProbe:
+    enabled: true
+    path: /actuator/health
+    failureThreshold: 5
+    periodSeconds: 10
+    initialDelaySeconds: 30
+  rProbe:
+    enabled: true
+    path: /actuator/health
+    failureThreshold: 3
+    periodSeconds: 10
+    initialDelaySeconds: 15
+  env:
+    enabled: true
+    envFrom:
+      - secretRef:
+          name: mansu-business-app-sandbox
