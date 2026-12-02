@@ -4,7 +4,7 @@ namespace: sandbox
 values: |-
   fullnameOverride: crypto-api-service-v2
   image: 
-    repository: afrioneltd/mansu-crypto-service:staging-app-772
+    repository: afrioneltd/mansu-crypto-service:staging-app-773
   namespace: sandbox
   containerPort: 9001
   autoscaling:
