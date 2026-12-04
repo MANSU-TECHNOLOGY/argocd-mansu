@@ -4,7 +4,7 @@ namespace: production
 values: |-
   fullnameOverride: mansu-admin-portal
   image: 
-    repository: afrioneltd/mansu-admin-portal:prod-app-29
+    repository: afrioneltd/mansu-admin-portal:prod-app-30
   namespace: production
   containerPort: 80
   autoscaling:
