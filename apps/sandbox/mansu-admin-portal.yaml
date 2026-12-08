@@ -4,7 +4,7 @@ namespace: sandbox
 values: |-
   fullnameOverride: mansu-admin-portal
   image: 
-    repository: afrioneltd/mansu-admin-portal:app-169
+    repository: afrioneltd/mansu-admin-portal:app-170
   namespace: sandbox
   containerPort: 80
   autoscaling:
