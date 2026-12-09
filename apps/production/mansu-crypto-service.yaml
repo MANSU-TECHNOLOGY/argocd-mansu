@@ -4,7 +4,7 @@ namespace: production
 values: |-
   fullnameOverride: crypto-api-service
   image: 
-    repository: afrioneltd/mansu-crypto-service:prod-app-335
+    repository: afrioneltd/mansu-crypto-service:prod-app-336
   namespace: production
   containerPort: 9001
   autoscaling:
