@@ -4,7 +4,7 @@ namespace: sandbox
 values: |-
   fullnameOverride: mansu-business-app
   image:
-    repository: afrioneltd/mansu-business-app:app-14
+    repository: afrioneltd/mansu-business-app:app-15
   namespace: sandbox
   containerPort: 3000
   autoscaling:
